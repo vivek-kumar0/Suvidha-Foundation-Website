@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact Form</title>
+  <link rel="stylesheet" href="E:\vivek vscode\web dev\SuvidhaFoundation\Contact.css" />
+  <script src="https://kit.fontawesome.com/64d58efce2.js" crossorigin="anonymous"></script>
+</head>
+
+<body>
+  <!-- Nav Bar Start -->
+  <div class="navbar navbar-expand-lg bg-dark navbar-dark">
+    <div class="navbar-items">
+      <a href="https://forms.gle/pD89BmSfZhioPFK99" class="btn" target="_blank">Apply For Internship</a>&nbsp;&nbsp;
+      <a href="E:\vivek vscode\web dev\SuvidhaFoundation\Help.html" class="btn">Help Now</a>
+      <a href="E:\vivek vscode\web dev\SuvidhaFoundation\Suvidhhtml.html" class="nav-item nav-link">Events</a>
+      <a href="E:\vivek vscode\web dev\SuvidhaFoundation\Galler.html" class="nav-item nav-link">Gallery</a>
+      <a href="E:\vivek vscode\web dev\SuvidhaFoundation\OurDonor.html" class="nav-item nav-link">Our Donors</a>
+      <a href="E:\vivek vscode\web dev\SuvidhaFoundation\Contact.html" class="nav-item nav-link">Contact</a>
+    </div>
+  </div>
+  <!-- Nav Bar End -->
+
+  <div class="container">
+    <span class="big-circle"></span>
+    <img src="img/shape.png" class="square" alt="" />
+    <div class="form">
+      <div class="contact-info">
+        <h3 class="title">Let's get in touch</h3>
+        <p class="text">
+          <span>Nagpur Headquarter:</span><br>
+          Suvidha Foundation, Walni Ward No. 1, Jai Bhole Nagar, Walni, Saoner Nagpur, Maharashtra 441102
+        </p>
+
+        <div class="info">
+          <div class="information">
+            <p><span>Hyderabad Headquarter: </span><br> Nirman Pushpak, C Block 701, 500090, <br>Hyderabad
+            </p>
+          </div>
+          <div class="information">
+            <a href="E:\vivek vscode\web dev\SuvidhaFoundation\Suvidhhtml.html"><h4>info@suvidhafoundationedutech.org</h4></a>
+          </div>
+        </div><br>
+        <!-- instagram and Linkeden -->
+        <div class="socialmedia">
+          <a href="https://instagram.com/suvidha_mahila_mandal?igshid=YmMyMTA2M2Y=" target="_blank"> <h4>Instagram</h4></a><br>
+          <a href="https://www.linkedin.com/company/suvidha-foundation/mycompany/" target="_blank"> <h4>LinkedIn</h4></a>
+        </div>
+
+        <div class="social-media">
+          <p>Connect with us :</p>
+          <div class="social-icons">
+            <h4>+91 7020044091</h4>
+          </div>
+        </div>
+      </div>
+
+      <div class="contact-form">
+        <span class="circle one"></span>
+        <span class="circle two"></span>
+
+        <form action="index.html" autocomplete="off">
+          <h3 class="title">Contact us</h3>
+          <div class="input-container">
+            <input type="text" name="name" class="input" required />
+            <label for=""></label>
+            <span>Username</span>
+          </div>
+          <div class="input-container">
+            <input type="email" name="email" class="input" required />
+            <label for=""></label>
+            <span>Email</span>
+          </div>
+          <div class="input-container">
+            <input type="tel" name="phone" class="input" required />
+            <label for=""></label>
+            <span>Phone</span>
+          </div>
+          <div class="input-container textarea">
+            <textarea name="message" class="input" required></textarea>
+            <label for=""></label>
+            <span>Message</span>
+          </div>
+          <input type="submit" value="Send" class="btn" />
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <div class="footer-content">
+      <p>&copy; 2024 Suvidha Foundation.</p>
+      <div class="socials">
+        <a href="#"><i class="fab fa-facebook-f"></i></a>
+        <a href="#"><i class="fab fa-twitter"></i></a>
+        <a href="#"><i class="fab fa-instagram"></i></a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    document.getElementById('contactForm').addEventListener('submit', function (event) {
+      event.preventDefault(); // Prevent default form submission
+
+      const formData = {
+        name: this.name.value,
+        email: this.email.value,
+        phone: this.phone.value,
+        message: this.message.value
+      };
+
+      // Send data to the backend
+      fetch('YOUR_BACKEND_URL_HERE', { // Replace with your backend URL
+        method: 'POST',
+        headers: {
+          'Content-Type': 'application/json',
+        },
+        body: JSON.stringify(formData)
+      })
+        .then(response => response.json())
+        .then(data => {
+          console.log('Success:', data);
+          alert('Message sent successfully!'); // Show success message
+        })
+        .catch((error) => {
+          console.error('Error:', error);
+          alert('Error sending message.'); // Show error message
+        });
+    });
+  </script>
+
+  <script src="E:\vivek vscode\web dev\SuvidhaFoundation\Contact.js"></script>
+</body>
+
+</html>

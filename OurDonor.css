@@ -1,0 +1,277 @@
+/* Global Styles */
+body {
+    font-family: 'Quicksand', sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #fffcfc;
+    color: #333;
+}
+
+h2,
+h3 {
+    color: #4348d3;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #4f5155;
+    padding: 15px 0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* transition: transform 0.1s; */
+}
+
+.navbar-brand {
+    flex: 1;
+    display: flex;
+    justify-content: center;
+}
+
+.navbar-nav {
+    margin: auto;
+}
+
+.nav-item {
+    margin: 0 15px;
+    color: white;
+    text-decoration: none;
+    font-size: 20px;
+    font-family: 'Courier New', Courier, monospace;
+    border: 0 solid whitesmoke;
+}
+
+.nav-item a {
+    color: #ff0808;
+    font-weight: bold;
+    transition: color 0.3s;
+}
+
+.nav-item:hover {
+    color: #ffcc00;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.btn-warning {
+    background-color: #ffcc00;
+    border: none;
+    color: #544c4c;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn-warning:hover {
+    background-color: white;
+    text-decoration: none;
+    color: white;
+}
+
+
+/* Sticky Nav Bar */
+.nav-sticky {
+    position: sticky;
+    top: 0;
+    z-index: 1030;
+}
+
+/* Responsive Styles */
+@media (max-width: 992px) {
+    .navbar-nav {
+        flex-direction: column;
+        background-color: #343a40;
+        position: absolute;
+        width: 100%;
+        top: 100%;
+        left: 0;
+        display: none;
+    }
+
+    .navbar-collapse.show {
+        display: flex;
+    }
+
+    .nav-item {
+        margin: 10px 0;
+        justify-content: center;
+        align-items: center;
+    }
+}
+
+.btn-warning {
+    background-color: #ffcc00;
+    border: none;
+    color: #333;
+    padding: 10px 20px;
+    border-radius: 5px;
+    transition: background-color 0.3s;
+}
+
+.btn-warning:hover {
+    background-color: #ffc107;
+}
+
+
+/* General Styles */
+
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* Header Section */
+.section-header {
+    margin: 2rem 0;
+    padding: 1rem;
+}
+
+.section-header h2 {
+    font-size: 2.5rem;
+    color: #077ef5;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: bold;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.section-header h5 {
+    font-size: 1.2rem;
+    color: #8c919e;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Table Styles */
+.table {
+    width: 100%;
+    margin: 20px 0;
+    border-collapse: collapse;
+    background-color: #fff;
+    border-radius: 8px;
+    overflow: hidden;
+}
+
+.table th,
+.table td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid #ddd;
+}
+
+.table th {
+    background-color: #3498db;
+    color: white;
+}
+
+.table tbody tr:hover {
+    background-color: #f1c40f;
+}
+
+
+/* Footer Styles */
+.footer {
+    display: flex;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 10px 0;
+    background-color: #343a40;
+    color: #ffffff;
+}
+
+.footer h2 {
+    color: #ffc107;
+}
+
+.footer h5 {
+    font-size: 20px;
+    color: #ffffff;
+}
+
+.footer h6 {
+    color: #ffc107;
+    font-size: 1rem;
+}
+
+.footer p {
+    margin: 0 0 10px;
+}
+
+.footer a {
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.footer a:hover {
+    text-decoration: underline;
+}
+
+
+.footer .row {
+    display: flex;
+    justify-content: space-between;
+    margin-left: 0;
+}
+
+.footer .col-lg-3 {
+    flex: 1;
+    margin: 0 15px;
+}
+
+.footer .col-lg-3 ul {
+    list-style-type: none;
+    padding: 0;
+}
+
+.footer .col-lg-3 ul li {
+    margin-bottom: 10px;
+}
+
+.footer .col-lg-3 ul li a {
+    color: #ffc107;
+    text-decoration: none;
+}
+
+.footer .col-lg-3 ul li a:hover {
+    text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .footer .row {
+        flex-direction: column;
+    }
+
+    .footer .col-lg-3,
+    .footer .col-md-6 {
+        margin-bottom: 20px;
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+.footer-container {
+    background-color: #23272b;
+}
+
+.footer-container h3 {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-size: 13px;
+}
+
+.footer-container h3 a {
+    margin-top: 30px;
+    color: #ffc107;
+    text-decoration: none;
+
+}
+
+.footer-container h3 span {
+    color: whitesmoke;
+    margin-top: 30px;
+}
